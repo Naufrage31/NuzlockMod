@@ -1,0 +1,24 @@
+Author: Contributeurs UltraLuneNuzlocke
+
+Version:
+    Major: 1
+    Minor: 0
+    Revision: 0
+
+Targets:
+    - 0x001B5100
+
+Title: Nuzlocke Ultra-Lune
+
+Summary: Règles Nuzlocke automatiques pour Pokémon Ultra-Lune
+
+Description: |
+  Plugin open source (GPL-3.0) imposant les règles d'un Nuzlocke :
+  mort définitive, limite de niveau, 1 capture par zone,
+  clause des doublons, mode Défini forcé.
+
+Compatibility: Pokémon Ultra-Lune
+
+MemorySize: 5MiB
+
+UsePrivateMemory: false
